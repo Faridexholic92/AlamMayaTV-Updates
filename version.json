@@ -1,9 +1,9 @@
 {
-  "versionCode": 8,
-  "versionName": "2.4.0",
-  "title": "AlamMayaTV v2.4.0 • Android TV Hero Edition",
-  "changelog": "• Redesigned Android TV UI optimized for Hako Pro & TV boxes\n• New Purple-Magenta-Orange glass aesthetic with custom logo & TV banner\n• Seamless Home Hub + Fullscreen Live Player (zero reload switching)\n• Smooth ViewHolder channel guide, overscan safe margins & EPG progress bar\n• Improved Subtitles (CC) & Audio track selection",
-  "apkUrl": "https://github.com/Faridexholic92/AlamMayaTV-Updates/releases/download/v2.4.0/AlamMayaTV-2.4.0.apk",
-  "tvApkUrl": "https://github.com/Faridexholic92/AlamMayaTV-Updates/releases/download/v2.4.0/AlamMayaTV-AndroidTV.apk",
+  "versionCode": 9,
+  "versionName": "2.5.0",
+  "title": "AlamMayaTV v2.5.0 • Live Health Check & Fresh Playlists",
+  "changelog": "• Added Live Channel Health Checker with Auto-Disable for dead channels\n• Added Disabled Dead Channels manager (view or restore anytime)\n• Added 315+ verified live channels & purged 103 dead links (1,597 active channels)\n• Built-in Public Live Playlists directory (Malaysia, SG, ID, Sports, Movies, Kids, Roku, Samsung, Plex, Pluto, Free-TV)\n• Improved StreamHealth detection for MPEG-DASH (.mpd) and Radio FM streams",
+  "apkUrl": "https://github.com/Faridexholic92/AlamMayaTV-Updates/releases/download/v2.5.0/AlamMayaTV-2.5.0.apk",
+  "tvApkUrl": "https://github.com/Faridexholic92/AlamMayaTV-Updates/releases/download/v2.5.0/AlamMayaTV-AndroidTV.apk",
   "forceUpdate": false
 }
