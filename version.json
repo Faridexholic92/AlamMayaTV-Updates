@@ -1,9 +1,9 @@
 {
-  "versionCode": 9,
-  "versionName": "2.5.0",
-  "title": "AlamMayaTV v2.5.0 • Live Health Check & Fresh Playlists",
-  "changelog": "• Added Live Channel Health Checker with Auto-Disable for dead channels\n• Added Disabled Dead Channels manager (view or restore anytime)\n• Added 315+ verified live channels & purged 103 dead links (1,597 active channels)\n• Built-in Public Live Playlists directory (Malaysia, SG, ID, Sports, Movies, Kids, Roku, Samsung, Plex, Pluto, Free-TV)\n• Improved StreamHealth detection for MPEG-DASH (.mpd) and Radio FM streams",
-  "apkUrl": "https://github.com/Faridexholic92/AlamMayaTV-Updates/releases/download/v2.5.0/AlamMayaTV-2.5.0.apk",
-  "tvApkUrl": "https://github.com/Faridexholic92/AlamMayaTV-Updates/releases/download/v2.5.0/AlamMayaTV-AndroidTV.apk",
+  "versionCode": 11,
+  "versionName": "2.6.0",
+  "title": "AlamMayaTV v2.6.0 • XMLTV EPG, Search, Radio Background & Fullscreen Gestures",
+  "changelog": "• Added instant TV Channel Search + Recent watch history on TV & Mobile\n• Upgraded to Real-Time XMLTV EPG feed (RTM Klik & Xtream XMLTV) with smart MYT fallback\n• Added Video Quality cap selector (Auto/1080p/720p/480p/360p), Multi-Server switcher & Live Signal HUD\n• Added Background Radio FM Player with lockscreen & notification media controls\n• Enforced 4-digit Parental PIN lock across TV and Mobile + Fullscreen touch gestures\n• Added TV6 RTM, Dewan Rakyat, Dewan Negara + Optional Auto-Start on TV Boot\n• Encrypted persistent playlist storage shared across TV and Mobile modes",
+  "apkUrl": "https://github.com/Faridexholic92/AlamMayaTV-Updates/releases/download/v2.6.0/AlamMayaTV-2.6.0.apk",
+  "tvApkUrl": "https://github.com/Faridexholic92/AlamMayaTV-Updates/releases/download/v2.6.0/AlamMayaTV-AndroidTV.apk",
   "forceUpdate": false
 }
