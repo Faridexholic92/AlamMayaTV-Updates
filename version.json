@@ -1,9 +1,10 @@
 {
-  "versionCode": 11,
-  "versionName": "2.6.0",
-  "title": "AlamMayaTV v2.6.0 • XMLTV EPG, Search, Radio Background & Fullscreen Gestures",
-  "changelog": "• Added instant TV Channel Search + Recent watch history on TV & Mobile\n• Upgraded to Real-Time XMLTV EPG feed (RTM Klik & Xtream XMLTV) with smart MYT fallback\n• Added Video Quality cap selector (Auto/1080p/720p/480p/360p), Multi-Server switcher & Live Signal HUD\n• Added Background Radio FM Player with lockscreen & notification media controls\n• Enforced 4-digit Parental PIN lock across TV and Mobile + Fullscreen touch gestures\n• Added TV6 RTM, Dewan Rakyat, Dewan Negara + Optional Auto-Start on TV Boot\n• Encrypted persistent playlist storage shared across TV and Mobile modes",
-  "apkUrl": "https://github.com/Faridexholic92/AlamMayaTV-Updates/releases/download/v2.6.0/AlamMayaTV-2.6.0.apk",
-  "tvApkUrl": "https://github.com/Faridexholic92/AlamMayaTV-Updates/releases/download/v2.6.0/AlamMayaTV-AndroidTV.apk",
+  "versionCode": 12,
+  "versionName": "2.7.0",
+  "title": "AlamMayaTV v2.7.0 • 2,389 Live Channels, Multi-View, EPG Grid & R8 Optimized",
+  "changelog": "• Added 789 verified live HD/4K channels (including Maah TV) + 278 backup streams (2,389 channels total)\n• Added Multi-View Split-Screen (2 channels side-by-side) on Android TV\n• Added Multi-Channel EPG Grid (Now & Next) with Auto-Switch Program Reminders\n• Added Auto-Reconnect on Internet Recovery + Stream Buffer Presets (Fast / Balanced / Anti-Lag)\n• Added Last Channel Recall (0 / Last Key) & Unified TV/Mobile Favorites\n• Added Saved Playlist Manager with Auto-Refresh + Backup/Restore Settings (.json)\n• Added full #EXTVLCOPT User-Agent, Referer & inline pipe header support + tvg-logo parsing\n• Enabled R8 shrinking/obfuscation (~2.57 MB APK) & SHA-256 verified OTA updates",
+  "apkUrl": "https://github.com/Faridexholic92/AlamMayaTV-Updates/releases/download/v2.7.0/AlamMayaTV-2.7.0.apk",
+  "tvApkUrl": "https://github.com/Faridexholic92/AlamMayaTV-Updates/releases/download/v2.7.0/AlamMayaTV-AndroidTV.apk",
+  "sha256": "169ce32ea4bbb3d0d45e88bacd70a20f06c5e4219b3af5afc8d48c00adeb5149",
   "forceUpdate": false
 }
