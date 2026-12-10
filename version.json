@@ -1,10 +1,10 @@
 {
-  "versionCode": 13,
-  "versionName": "2.7.1",
-  "title": "AlamMayaTV v2.7.1 • 3,486 All-in-One Live Channels (Zero US Geo-Block)",
-  "changelog": "• Pre-loaded 1,097 more verified live channels + 231 backup streams directly inside the app (3,486 live channels total)\n• Excluded US-only geo-blocked FAST streams (Samsung/Plex/Pluto/Roku/Tubi) and filtered out 1,809 dead/geo-blocked URLs\n• Removed manual Public Live Playlists picker so all channels are ready directly inside categories\n• Includes Multi-View Split-Screen, EPG Grid + Auto-Switch Reminders, Auto-Reconnect, Buffer Presets, Last Channel Recall, Backup/Restore & R8 optimization (~2.63 MB)",
-  "apkUrl": "https://github.com/Faridexholic92/AlamMayaTV-Updates/releases/download/v2.7.1/AlamMayaTV-2.7.1.apk",
-  "tvApkUrl": "https://github.com/Faridexholic92/AlamMayaTV-Updates/releases/download/v2.7.1/AlamMayaTV-AndroidTV.apk",
-  "sha256": "e68d0e9415a585d9ef321819d2af66a633cbdfb1e9af0baee0831a8fe484e50d",
-  "forceUpdate": false
+  "versionCode": 14,
+  "versionName": "2.8.0",
+  "title": "AlamMayaTV v2.8.0 • VOD Addons (Stremio/Nuvio), Clean Malaysia TV & Pro Controls",
+  "changelog": "• Added VOD Movies & Series Hub with Stremio / Nuvio-compatible Addon Engine (manifest.json) + built-in Cinemeta catalog & Xtream VOD support\n• Cleaned Malaysia tab to 24 verified always-live Malaysia TV channels + 24 MY Radio FM (removed 6 dead 403 streams, merged duplicates, moved foreign channels; 3,478 channels total)\n• Added TV Voice Search (remote microphone), Pin Channels to Top & Hide/Show Categories\n• Added Audio Volume Booster (100%–200% LoudnessEnhancer) & CC Subtitle Styling (size & yellow/white presets)\n• Added Fullscreen Corner Digital Clock, Anti Burn-In Radio FM Screensaver (TV) & Kids Touch Lock (Mobile)\n• R8 optimized (~2.64 MB APK) & SHA-256 verified OTA updates",
+  "apkUrl": "https://github.com/Faridexholic92/AlamMayaTV-Updates/releases/download/v2.8.0/AlamMayaTV-2.8.0.apk",
+  "tvApkUrl": "https://github.com/Faridexholic92/AlamMayaTV-Updates/releases/download/v2.8.0/AlamMayaTV-AndroidTV.apk",
+  "sha256": "ca3d583633e2ead2a6fbb65070ef62c41c8015235815cf769555e1a16015635b",
+  "forceUpdate": true
 }
