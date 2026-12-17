@@ -1,10 +1,10 @@
 {
-  "versionCode": 14,
-  "versionName": "2.8.0",
-  "title": "AlamMayaTV v2.8.0 • VOD Addons (Stremio/Nuvio), Clean Malaysia TV & Pro Controls",
-  "changelog": "• Added VOD Movies & Series Hub with Stremio / Nuvio-compatible Addon Engine (manifest.json) + built-in Cinemeta catalog & Xtream VOD support\n• Cleaned Malaysia tab to 24 verified always-live Malaysia TV channels + 24 MY Radio FM (removed 6 dead 403 streams, merged duplicates, moved foreign channels; 3,478 channels total)\n• Added TV Voice Search (remote microphone), Pin Channels to Top & Hide/Show Categories\n• Added Audio Volume Booster (100%–200% LoudnessEnhancer) & CC Subtitle Styling (size & yellow/white presets)\n• Added Fullscreen Corner Digital Clock, Anti Burn-In Radio FM Screensaver (TV) & Kids Touch Lock (Mobile)\n• R8 optimized (~2.64 MB APK) & SHA-256 verified OTA updates",
-  "apkUrl": "https://github.com/Faridexholic92/AlamMayaTV-Updates/releases/download/v2.8.0/AlamMayaTV-2.8.0.apk",
-  "tvApkUrl": "https://github.com/Faridexholic92/AlamMayaTV-Updates/releases/download/v2.8.0/AlamMayaTV-AndroidTV.apk",
-  "sha256": "ca3d583633e2ead2a6fbb65070ef62c41c8015235815cf769555e1a16015635b",
+  "versionCode": 16,
+  "versionName": "2.9.0",
+  "title": "AlamMayaTV v2.9.0 • Full VOD Experience, Continue Watching, Themes & Grid View",
+  "changelog": "• Added Featured Hero Banner, Genre Filter Chips, Continue Watching & My List (Watchlist) inside the VOD Poster Hub\n• Added Series Season & Episode Picker (via Cinemeta metadata) before resolving streams\n• Added VOD Timeline SeekBar (-10s / Seek / +10s) with Auto-Resume on both Android TV & Mobile\n• Added App Theme Switcher (Cosmic Purple, Midnight AMOLED & Ocean Dark Blue)\n• Added Mobile List vs 2-Column Grid View toggle + EPG Show & Progress Bar on Android TV Carousel cards\n• Includes 24 Clean Always-Live Malaysia TV + 24 MY Radio FM (3,478 total), Voice Search, Audio Booster, Subtitle Styling & Kids Touch Lock",
+  "apkUrl": "https://github.com/Faridexholic92/AlamMayaTV-Updates/releases/download/v2.9.0/AlamMayaTV-2.9.0.apk",
+  "tvApkUrl": "https://github.com/Faridexholic92/AlamMayaTV-Updates/releases/download/v2.9.0/AlamMayaTV-AndroidTV.apk",
+  "sha256": "71b7cc71d5cde8a2446a983589900ed611ab66358570a59c200980678adc4f07",
   "forceUpdate": true
 }
